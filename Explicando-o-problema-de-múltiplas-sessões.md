@@ -13,7 +13,7 @@ Normalmente, caso esse erro aconteça com você, somente fechando a outra sessã
 
 # Como consertar esse problema
 
-Primeiro, faça o login na sua conta QU4DRI, no endereço eletrônico [https://qu4dri.com/my-account/](https://qu4dri.com/my-account/)
+Primeiro, faça o login na sua conta QU4DRI, no endereço eletrônico [https://qu4dri.com/minha-conta/](https://qu4dri.com/minha-conta/)
 
 ![image](https://github.com/user-attachments/assets/d58a3e03-4889-401a-b457-3268e06c4fdd)
 
