@@ -31,5 +31,5 @@ Nessa nova página, clique no botão em vermelho "Sair de Todos os Dispositivos"
 
 Feito isso, você não irá só desconectar da página atual, mas todas as sessões do simulador serão desconectadas também serão desconectadas. Isso irá permitir com que você faça o login novamente no simulador, sem muitos problemas :)
 
-Se o erro persistir, não se esqueça de nos informar na página de **Issues**.
+Se o erro persistir, não se esqueça de nos informar na página de [Issues](https://github.com/Qu4dri-BoardGames/Espaco-do-Usuario-QU4DRI/issues).
 
